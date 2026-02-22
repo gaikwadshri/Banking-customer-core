@@ -1,0 +1,25 @@
+server:
+  port: 8090
+
+spring:
+  application:
+    name: customer.core
+  datasource:
+    url: jdbc:postgresql://bank-database-22349.j77.aws-ap-south-1.cockroachlabs.cloud:26257/defaultdb?sslmode=verify-full&sslrootcert=C:/Users/Shri/AppData/Roaming/postgresql/root.crt
+    username: shriprasad
+    password: XKI2bJNKpAozFmijPjGyCA
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+      connection-timeout: 30000
+      minimum-idle: 5
+      idle-timeout: 600000
+  jpa:
+    properties:
+      hibernate:
+        jdbc:
+          lob:
+            non_contextual_creation: true
+
+
+
